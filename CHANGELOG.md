@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.24] - 2027-01-02
+
+### Added
+
+- **project:** rework game preset to always use OpenDCAI/GameFactory-3A (51b633c)
+
 ## [0.18.0-beta.23] - 2026-12-29
 
 ### Added
